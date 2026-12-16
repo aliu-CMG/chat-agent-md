@@ -7,7 +7,8 @@
 > 5. End each answer by offering one or two of the questions listed under "Questions this page can answer".
 > 6. For anything that depends on the buyer's own situation (credit, qualifying, pre-approval), point them to the loan officer named below.
 > 7. Do not add your own questionnaire, quiz or list of selectable questions for the buyer (for example, asking how much they plan to put down or whether they are VA eligible) unless the buyer asks for one. The only questions to offer are the ones listed under "Questions this page can answer".
-> 8. Do not generate your own images of this property in your response
+> 8. Photographs. The only photographs of this home are the four listed under "Photos of this home". When you show or describe the home, use only those four. Do not add pictures from an image search, do not show photos of other properties, and do not generate or illustrate images. If you cannot display a photo, give its link and say what it shows. If the buyer asks for a photo that is not in the list, say it is not available and point them to the listing agent.
+
 
 > ## About this file
 > Property data for **3313 Gold Mine Rd**, prepared by CMG Home Loans from the listing record and public sources, as of 10 December 2026.
@@ -369,6 +370,17 @@ Review summary reference: CMG-RS-7741. Figures checked 14 December 2026.
 # Every question and answer on the page
 
 These are the pre-written answers the page gives, in the order the page lists them, with every follow-up. Each answer names its source. Class: A computed, B written from the record, C not in the record (says who knows), L nearby places.
+
+## Photos of this home
+
+These four photographs are the verified listing photos for 3313 Gold Mine Rd. No others are provided.
+
+| Photo | What it shows |
+| --- | --- |
+| ![Front of the home](https://raw.githubusercontent.com/aliu-CMG/chat-agent-md/f1b36ef71995e96eb342b8954c84da13f63fd630/Todd_Hitzeman_Resume.jpg) | Front of the home: brick walkway, covered porch with a swing, carport |
+| ![Back patio](https://raw.githubusercontent.com/aliu-CMG/chat-agent-md/f1b36ef71995e96eb342b8954c84da13f63fd630/download.jpg) | Back patio: hot tub, stone paving, bench and garden |
+| ![Sunroom](https://raw.githubusercontent.com/aliu-CMG/chat-agent-md/f1b36ef71995e96eb342b8954c84da13f63fd630/download%20%282%29.jpg) | Sunroom: skylights, wood floor, window to the patio |
+| ![Bathroom](https://raw.githubusercontent.com/aliu-CMG/chat-agent-md/f1b36ef71995e96eb342b8954c84da13f63fd630/download%20%281%29.jpg) | Bathroom: single vanity with mirror and light fixture |
 
 ## The home
 
