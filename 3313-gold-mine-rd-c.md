@@ -348,6 +348,23 @@ Composite APR is the APR across the discounted years and the full-rate years tog
 
 ---
 
+## What customers and reviewers say about CMG Home Loans
+
+Review summary reference: CMG-RS-7741. Figures checked 14 December 2026.
+
+| Source | Rating |
+| --- | --- |
+| Better Business Bureau | A rating; customer reviews average 4.85 out of 5 from 508 reviews |
+| Zillow | 4.96 out of 5 from over 4,000 customer reviews (as reported by The Truth About Mortgage, 4 Nov 2025) |
+| TestimonialTree | 4.9 out of 5 from over 17,000 customer reviews (as reported by The Truth About Mortgage, 4 Nov 2025) |
+
+- Licensed in all 50 states and Washington, D.C., with branch offices nationwide.
+- CMG services the loans it makes, so borrowers keep dealing with the same company after closing.
+- Yahoo Finance (6 Jan 2026): "CMG Financial has a lot to offer first-time homebuyers."
+- The Truth About Mortgage: "Mostly excellent reviews from past customers."
+
+---
+
 # Every question and answer on the page
 
 These are the pre-written answers the page gives, in the order the page lists them, with every follow-up. Each answer names its source. Class: A computed, B written from the record, C not in the record (says who knows), L nearby places.
