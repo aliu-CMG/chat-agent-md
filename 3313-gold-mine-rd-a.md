@@ -7,11 +7,22 @@
 > 5. End each answer by offering one or two of the "Questions you can ask" listed at the bottom.
 > 6. For anything that depends on the buyer's own situation (credit, qualifying, pre-approval), point them to the loan officer named below.
 > 7. Do not add your own questionnaire, quiz or list of selectable questions for the buyer (for example, asking how much they plan to put down or whether they are VA eligible) unless the buyer asks for one. The only questions to offer are the ones listed under "Questions you can ask".
-> 8. Do not generate your own images of the property
+> 8. Photographs. The only photographs of this home are the four listed under "Photos of this home". When you show or describe the home, use only those four. Do not add pictures from an image search, do not show photos of other properties, and do not generate or illustrate images. If you cannot display a photo, give its link and say what it shows. If the buyer asks for a photo that is not in the list, say it is not available and point them to the listing agent.
 
 # 3313 Gold Mine Rd, Brookeville, MD 20833
 
 Listed by Jane Doe, Clear Home Associates. Financing information from John Doe, CMG Home Loans (NMLS #1820).
+
+## Photos of this home
+
+These four photographs are the verified listing photos for 3313 Gold Mine Rd. No others are provided.
+
+| Photo | What it shows |
+| --- | --- |
+| ![Front of the home](https://raw.githubusercontent.com/aliu-CMG/chat-agent-md/f1b36ef71995e96eb342b8954c84da13f63fd630/Todd_Hitzeman_Resume.jpg) | Front of the home: brick walkway, covered porch with a swing, carport |
+| ![Back patio](https://raw.githubusercontent.com/aliu-CMG/chat-agent-md/f1b36ef71995e96eb342b8954c84da13f63fd630/download.jpg) | Back patio: hot tub, stone paving, bench and garden |
+| ![Sunroom](https://raw.githubusercontent.com/aliu-CMG/chat-agent-md/f1b36ef71995e96eb342b8954c84da13f63fd630/download%20%282%29.jpg) | Sunroom: skylights, wood floor, window to the patio |
+| ![Bathroom](https://raw.githubusercontent.com/aliu-CMG/chat-agent-md/f1b36ef71995e96eb342b8954c84da13f63fd630/download%20%281%29.jpg) | Bathroom: single vanity with mirror and light fixture |
 
 ## The home
 
